@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "desire_client",
+  "version": "${version}",
+  "name": "Desire Client",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.desire.client.DesireClientMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
